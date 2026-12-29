@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "UniformTree148a",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
